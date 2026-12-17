@@ -1,4 +1,5 @@
 
+// Гладков Фёдор ПИ-61 Вариант 86: Конвертация валют
 #include <iostream>
 #include <iomanip>
 #include <locale.h>
